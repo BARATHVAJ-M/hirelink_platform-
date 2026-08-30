@@ -1,0 +1,32 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+logs/
+*.log
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Uploads
+server/uploads/profiles/*
+!server/uploads/profiles/.gitkeep
+server/uploads/proofs/*
+!server/uploads/proofs/.gitkeep
+server/uploads/jobs/*
+!server/uploads/jobs/.gitkeep

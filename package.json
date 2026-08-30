@@ -1,0 +1,14 @@
+{
+  "name": "hirelink-monorepo",
+  "version": "1.0.0",
+  "description": "Daily Gig Workers Platform - Root",
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "start:server": "cd server && npm start",
+    "start:app": "cd app && flutter run",
+    "start": "concurrently \"npm run start:server\" \"npm run start:app\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
